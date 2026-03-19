@@ -1,5 +1,8 @@
 radio.onReceivedNumber(function (receivedNumber) {
     basic.showString("" + (receivedNumber))
+    if (true) {
+        radio.sendString("Danke")
+    }
 })
 input.onButtonEvent(Button.A, input.buttonEventValue(ButtonEvent.Down), function () {
     radio.sendString("Hallo")
