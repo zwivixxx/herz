@@ -1,10 +1,7 @@
 radio.onReceivedNumber(function (receivedNumber) {
-    basic.showIcon(IconNames.Heart)
+    basic.showString("" + (receivedNumber))
 })
 input.onButtonEvent(Button.A, input.buttonEventValue(ButtonEvent.Down), function () {
-    radio.sendNumber(0)
-})
-input.onButtonEvent(Button.AB, input.buttonEventValue(ButtonEvent.Down), function () {
-    basic.clearScreen()
+    radio.sendString("Hallo")
 })
 radio.setGroup(5)
